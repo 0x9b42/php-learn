@@ -1,7 +1,7 @@
 <?php
 
 // FOR LOOP
-for ($i = 2; $i <= 20; $i += 2) {
+for ($i = 1; $i <= 5; $i++) {
   echo "For loop iteration: $i\n";
 }
 
@@ -24,9 +24,33 @@ foreach ($fruits as $fruit) {
   echo "Fruit: $fruit\n";
 }
 
-for ($i = 1; $i < 7; $i++) {
-  for ($j = 1; $j < $i; $j++) {
-    echo '*';
+echo "\n----\n";
+echo "count down\n";
+for ($i = 5; $i > 0; $i--) {
+  echo "$i\n";
+}
+echo "Blast off";
+echo "\n---- Even Numbers ----\n";
+
+for ($i = 1; $i <= 20; $i++) {
+  if ($i % 2 === 0) {
+    echo "$i\n";
+  }
+}
+echo "---- Odd or Even ----\n";
+
+$number = 7;
+
+if ($number % 2 === 0) {
+  echo "$number is even\n";
+} else {
+  echo "$number is odd\n";
+}
+echo "---- Pattern ----\n";
+
+for ($i = 1; $i <= 5; $i++) {
+  for ($j = 1; $j <= $i; $j++) {
+    echo "*";
   }
   echo "\n";
 }
